@@ -274,7 +274,7 @@ export default function MemberCardModal({
                       <strong className="block mb-1 text-rose-950 font-bold">
                         Peringatan Kewajiban Denda Keterlambatan:
                       </strong>
-                      Kartu ini memiliki denda buku yang belum terselesaikan. Harap segera menemui petugas perpustakaan di Gedung Literasi Lt. 2 untuk pengembalian dan penyelesaian denda Rp 1.000 / hari.
+                      Kartu ini memiliki denda buku yang belum terselesaikan. Harap segera menemui petugas perpustakaan SMK N 1 Purwokerto untuk pengembalian dan penyelesaian denda Rp 1.000 / hari.
                     </div>
                   )}
 

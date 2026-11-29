@@ -19,6 +19,13 @@ export const metadata: Metadata = {
   title: "SISPERPUS - Sistem Informasi Perpustakaan Sekolah",
   description:
     "Sistem Informasi Perpustakaan Sekolah Digital. Temukan, baca, dan pinjam koleksi buku sekolah secara mudah dan terpadu.",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico" },
+    ],
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
