@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Eye, EyeOff, ArrowLeft } from 'lucide-react';
+import { Eye, EyeOff, ArrowLeft, ArrowRight } from 'lucide-react';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -66,65 +66,61 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col lg:flex-row bg-[#FAF9F6] selection:bg-stone-900 selection:text-white">
-      {/* Left Panel: Atmospheric Editorial Heritage (Visible on Desktop) */}
-      <div className="hidden lg:flex lg:w-1/2 relative bg-stone-950 text-white flex-col justify-between p-14 xl:p-18 overflow-hidden select-none">
-        {/* Full-bleed authentic library image */}
-        <img
-          src="https://images.unsplash.com/photo-1507842229450-79a1df8c80d4?auto=format&fit=crop&w=1600&q=80"
-          alt="Perpustakaan Sekolah"
-          className="absolute inset-0 w-full h-full object-cover opacity-35 filter brightness-75 contrast-125"
-        />
+    <div className="min-h-screen flex flex-col lg:flex-row bg-[#FAF9F6] selection:bg-rose-950 selection:text-white">
+      {/* Left Panel: Deep Maroon Welcome Section (Desktop Split Screen) */}
+      <div className="hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-rose-950 via-[#700D1C] to-rose-950 text-white flex-col justify-between p-12 xl:p-16 overflow-hidden select-none">
+        {/* Subtle Ambient Decorative Circles */}
+        <div className="absolute -top-24 -left-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-rose-900/30 rounded-full blur-3xl pointer-events-none" />
 
-        {/* Quiet luxury dark gradients & warm ambient tint */}
-        <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/70 to-rose-950/50" />
-        <div className="absolute inset-0 bg-radial from-transparent via-stone-950/40 to-stone-950/90" />
-
-        {/* Top: Minimalist School Library Crest */}
+        {/* Top: Logo & Web Title Only */}
         <div className="relative z-10 flex items-center gap-3">
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center font-serif font-bold text-amber-200 text-lg shadow-xs transition-transform group-hover:scale-105">
+            <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-md border border-white/20 flex items-center justify-center font-serif font-black text-amber-300 text-lg shadow-sm transition-transform group-hover:scale-105">
               S
             </div>
             <div>
               <span className="font-serif font-bold text-lg tracking-tight text-white block leading-none">
                 SISPERPUS
               </span>
-              <span className="text-[10px] text-stone-300 font-sans tracking-widest uppercase mt-0.5 block">
-                Perpustakaan Sekolah Terpadu
+              <span className="text-[10px] text-amber-200/90 font-sans tracking-widest uppercase mt-0.5 block">
+                Perpustakaan Sekolah
               </span>
             </div>
           </Link>
         </div>
 
-        {/* Center: Thoughtful Editorial Quote */}
-        <div className="relative z-10 max-w-lg my-auto py-12">
-          <p className="font-serif italic text-2xl xl:text-3xl text-white/95 leading-relaxed mb-6 font-light">
-            &ldquo;Perpustakaan bukan sekadar tempat menyimpan buku, melainkan ruang bertemunya gagasan dan tempat tumbuhnya generasi pembelajar.&rdquo;
+        {/* Center: Welcome Back Statement & Direct Action */}
+        <div className="relative z-10 my-auto max-w-md py-12">
+          <h2 className="font-serif text-4xl xl:text-5xl font-black text-white tracking-tight leading-tight mb-4">
+            Selamat Datang!
+          </h2>
+          <p className="text-stone-200/90 text-sm xl:text-base leading-relaxed font-light mb-8">
+            Silakan masuk dengan akun resmi petugas untuk mengelola sirkulasi peminjaman, data anggota, dan katalog koleksi buku.
           </p>
 
-          <div className="flex items-center gap-3 text-stone-300 text-xs">
-            <span className="w-8 h-px bg-amber-400/70" />
-            <span className="font-medium tracking-wide text-amber-200/90">
-              Sistem Informasi Sirkulasi &amp; Preservasi Koleksi
-            </span>
-          </div>
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-white/40 text-white text-xs sm:text-sm font-semibold hover:bg-white hover:text-rose-950 transition-all shadow-sm active:scale-95"
+          >
+            <span>Katalog Publik Siswa</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
 
-        {/* Bottom: Subtle Footer */}
-        <div className="relative z-10 pt-6 border-t border-white/10 flex items-center justify-between text-xs text-stone-400">
-          <span>SMK Praktik Lintas Bidang</span>
-          <span>Sesi Petugas Terproteksi</span>
+        {/* Bottom: Empty and Clean (Removed PLB, Sesi Petugas, etc) */}
+        <div className="relative z-10 text-xs text-stone-300/80">
+          &copy; 2026 SISPERPUS
         </div>
       </div>
 
-      {/* Right Panel: Clean, Seamless Form (No awkward card-in-card) */}
+      {/* Right Panel: Clean, Seamless Form */}
       <div className="w-full lg:w-1/2 flex flex-col justify-between min-h-screen p-6 sm:p-12 lg:p-16">
         {/* Top Navigation */}
         <div className="w-full max-w-sm mx-auto flex items-center justify-between">
           {/* Mobile Identity */}
           <div className="lg:hidden flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-stone-900 text-amber-200 flex items-center justify-center font-serif font-bold text-sm shadow-xs">
+            <div className="w-8 h-8 rounded-lg bg-rose-950 text-amber-300 flex items-center justify-center font-serif font-black text-sm shadow-xs">
               S
             </div>
             <span className="font-serif font-bold text-base text-stone-900 tracking-tight">
@@ -134,7 +130,7 @@ export default function LoginPage() {
 
           <Link
             href="/"
-            className="ml-auto inline-flex items-center gap-1.5 text-xs text-stone-500 hover:text-stone-900 font-medium transition-colors group cursor-pointer"
+            className="ml-auto inline-flex items-center gap-1.5 text-xs text-stone-500 hover:text-rose-950 font-medium transition-colors group cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
             <span>Kembali ke Beranda</span>
@@ -148,7 +144,7 @@ export default function LoginPage() {
               Masuk Petugas
             </h1>
             <p className="text-xs sm:text-sm text-stone-500 leading-relaxed font-normal">
-              Akses panel manajemen untuk mengelola sirkulasi peminjaman, data anggota, dan inventaris buku.
+              Masukkan kredensial akun Anda untuk mengakses panel admin perpustakaan.
             </p>
           </div>
 
@@ -174,8 +170,8 @@ export default function LoginPage() {
                 onChange={(e) => setUsername(e.target.value)}
                 required
                 autoFocus
-                placeholder="Masukkan username atau NIP petugas"
-                className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-200 bg-white text-stone-900 placeholder-stone-400 transition-all focus:outline-none focus:border-stone-900 focus:ring-1 focus:ring-stone-900 shadow-2xs"
+                placeholder="Masukkan username atau NIP"
+                className="w-full text-sm px-3.5 py-2.5 rounded-xl border border-stone-200 bg-white text-stone-900 placeholder-stone-400 transition-all focus:outline-none focus:border-rose-900 focus:ring-1 focus:ring-rose-900 shadow-2xs"
               />
             </div>
 
@@ -195,7 +191,7 @@ export default function LoginPage() {
                   required
                   placeholder="Masukkan kata sandi"
                   autoComplete="current-password"
-                  className="w-full text-sm px-3.5 py-2.5 pr-10 rounded-xl border border-stone-200 bg-white text-stone-900 placeholder-stone-400 transition-all focus:outline-none focus:border-stone-900 focus:ring-1 focus:ring-stone-900 shadow-2xs"
+                  className="w-full text-sm px-3.5 py-2.5 pr-10 rounded-xl border border-stone-200 bg-white text-stone-900 placeholder-stone-400 transition-all focus:outline-none focus:border-rose-900 focus:ring-1 focus:ring-rose-900 shadow-2xs"
                 />
                 <button
                   type="button"
@@ -214,7 +210,7 @@ export default function LoginPage() {
                   type="checkbox"
                   checked={rememberMe}
                   onChange={(e) => setRememberMe(e.target.checked)}
-                  className="rounded border-stone-300 text-stone-900 focus:ring-stone-900 cursor-pointer"
+                  className="rounded border-stone-300 text-rose-900 focus:ring-rose-900 cursor-pointer"
                 />
                 <span className="text-stone-600">Ingat sesi di perangkat ini</span>
               </label>
@@ -224,7 +220,7 @@ export default function LoginPage() {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full bg-stone-900 hover:bg-stone-800 text-white font-medium text-sm py-2.5 px-4 rounded-xl transition-all cursor-pointer shadow-sm hover:shadow active:scale-[0.99] disabled:opacity-60 flex items-center justify-center gap-2"
+                className="w-full bg-rose-900 hover:bg-rose-950 text-white font-medium text-sm py-2.5 px-4 rounded-xl transition-all cursor-pointer shadow-md hover:shadow-lg active:scale-[0.99] disabled:opacity-60 flex items-center justify-center gap-2"
               >
                 {isLoading ? 'Memverifikasi...' : 'Masuk ke Panel Petugas'}
               </button>
