@@ -31,8 +31,8 @@ export default function LibraryProfileSection() {
       desc: 'Dilengkapi area baca hening berpendingin udara, meja bundar diskusi kelompok, Wi-Fi sekolah, serta terminal pencarian katalog mandiri untuk kemudahan riset materi pelajaran.',
       btnText: 'LIHAT KATALOG',
       btnHref: '#katalog',
-      image: 'https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=1200&q=80',
-      alt: 'Ruang Diskusi dan Belajar Mandiri',
+      image: 'https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&w=1200&q=80',
+      alt: 'Area Meja Baca dan Ruang Diskusi Perpustakaan',
       isScheduleSlide: false,
     },
   ];
