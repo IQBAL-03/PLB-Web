@@ -102,11 +102,11 @@ export default function Footer() {
             <div className="space-y-2.5 text-stone-400 text-xs">
               <p className="flex items-start gap-2 text-stone-300">
                 <MapPin className="w-3.5 h-3.5 text-stone-500 shrink-0 mt-0.5" />
-                <span>Gedung Literasi Lt. 2, Kampus SMK Terpadu</span>
+                <span>SMK N 1 Purwokerto</span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-stone-500 shrink-0" />
-                <span className="hover:text-white transition-colors cursor-pointer">perpustakaan@sekolah.sch.id</span>
+                <span className="hover:text-white transition-colors cursor-pointer">perpustakaan@smkn1purwokerto.sch.id</span>
               </p>
               <div className="flex items-start gap-2 text-[11px] text-stone-400 pt-1">
                 <Clock className="w-3.5 h-3.5 text-stone-500 shrink-0 mt-0.5" />
@@ -120,7 +120,7 @@ export default function Footer() {
         {/* Bottom Centered Copyright Bar */}
         <div className="pt-8 flex flex-col items-center justify-center text-center text-xs">
           <p className="text-stone-400 font-medium tracking-wide">
-            &copy; 2026 SISPERPUS &bull; Sistem Informasi Perpustakaan Sekolah. Hak Cipta Dilindungi.
+            &copy; 2026 SISPERPUS &bull; Perpustakaan SMK N 1 Purwokerto. Hak Cipta Dilindungi.
           </p>
         </div>
       </div>

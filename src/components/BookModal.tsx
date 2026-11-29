@@ -104,7 +104,7 @@ export default function BookModal({
       } else if (foundMember.status === 'Menunggu Verifikasi') {
         setNisStatusMessage({
           type: 'warning',
-          text: 'Status anggota Anda sedang "Menunggu Verifikasi" oleh pustakawan di Gedung Literasi Lt. 2.',
+          text: 'Status anggota Anda sedang "Menunggu Verifikasi" oleh pustakawan SMK N 1 Purwokerto.',
         });
       } else if (foundMember.activeLoans >= 2) {
         setNisStatusMessage({

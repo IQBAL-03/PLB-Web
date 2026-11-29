@@ -38,10 +38,10 @@ export default function BorrowingGuideSection({
     },
     {
       step: '03',
-      title: 'Ambil Fisik di Lt. 2',
-      desc: 'Datang ke meja sirkulasi perpustakaan di Gedung Literasi Lantai 2. Tunjukkan NIS ke petugas pustakawan untuk serah terima buku fisik.',
+      title: 'Ambil Fisik Buku',
+      desc: 'Datang ke meja sirkulasi perpustakaan SMK N 1 Purwokerto. Tunjukkan NIS ke petugas pustakawan untuk serah terima buku fisik.',
       icon: MapPin,
-      actionText: 'Lihat Info Gedung',
+      actionText: 'Lihat Jam Layanan',
       onClick: onViewProfile || (() => handleScrollTo('profil')),
     },
     {

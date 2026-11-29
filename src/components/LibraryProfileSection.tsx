@@ -19,7 +19,7 @@ export default function LibraryProfileSection() {
     },
     {
       title: 'JAM LAYANAN OPERASIONAL',
-      desc: 'Layanan sirkulasi buku fisik dan ruang baca Gedung Literasi Lt. 2 buka setiap hari sekolah:',
+      desc: 'Layanan sirkulasi buku fisik dan ruang baca SMK N 1 Purwokerto buka setiap hari sekolah:',
       btnText: 'TATA CARA PINJAM',
       btnHref: '#panduan',
       image: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80',
